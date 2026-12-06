@@ -100,7 +100,7 @@ Creating relationships between tables is crucial for this analysis. It not only 
 
 Relationships enable the use of JOIN operations in queries, allowing data from multiple tables to be combined and retrieved in a single query. This leads to more efficient and streamlined data retrieval. By establishing relationships, it helps to avoid duplicating information in multiple tables and make the database more efficient in terms of storage and easier to maintain. Relationships provide a clear representation of the connections between different entities in the database. This makes the database structure more understandable and facilitates effective data modeling.
 
-For the complete data cleaning documentation, [Click Here](https://github.com/OchukoEjemudaro/Maven-Toys-Sales-Analysis/blob/main/Maven_Toy_Sales_Data_Cleaning_and_Procesing.pdf)
+For the complete data cleaning documentation, [Click Here](https://github.com/Adeyemikeji03/Maven-Toys-Sales-Analysis/blob/main/Maven_Toy_Sales_Data_Cleaning_and_Procesing.pdf)
 
 # Data Analysis and Insight
 
@@ -486,8 +486,7 @@ Thank You For Reading
 
 I’m interested in a Data Analyst role in an organization where I can showcase my skills, take more responsibilities, continue to learn, an organization that I can grow with, where my work will be highly beneficial to the organization.
 
-You can reach me on ochukoejemudaro@gmail.com or [Twitter](https://twitter.com/iamochuks/) or [LinkedIn](https://www.linkedin.com/in/ochukoejemudaro01/)
-
+You can reach me on adeyemikeji03@gmail.com
 THANK YOU
 
 
